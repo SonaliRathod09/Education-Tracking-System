@@ -1,0 +1,55 @@
+body{
+background-image:url('web.jpg');
+
+ background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 100%;
+      min-height: 100vh;
+}
+a{
+	color:white;
+	text-decoration:none;
+}
+#mymenu
+{
+background-color:rgba(0,0,0,0.4);
+color:white;
+text-align:right;
+}
+#mymenu ul li {
+padding:20px;
+display:inline-block;
+}
+#mymenu ul li:hover
+{
+background:blue;
+}
+#mydata
+{
+margin-top:100px;
+}
+table{
+background-color:rgba(0,0,0,0.4);
+color:white;
+box-shadow:10px 10px 10px black;
+}
+.t1
+{
+border-radius:15px;
+}
+.b1
+{
+background:linear-gradient(purple,orange);
+color:white;
+padding:10px;
+border-radius:20px 0px 20px 0px;
+}
+.b1:hover
+{
+background:linear-gradient(orange,purple);
+border-radius:0px 20px 0px 20px;
+}
+h1{
+    color: black;
+}
